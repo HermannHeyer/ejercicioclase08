@@ -1,0 +1,307 @@
+/* ================= ESTILOS GENERALES ================= */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f8f5f0;
+  color: #222;
+}
+
+/* ================= HEADER ================= */
+
+.header {
+  background-color: #3e2723;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+.logo {
+  color: white;
+  font-size: 1.5rem;
+  margin: 0;
+  font-weight: bold;
+}
+
+/* ================= MENÚ ================= */
+
+.menu-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.menu-links li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.menu-links li a:hover {
+  color: #ffcc80;
+}
+
+.btn-menu {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+/* ================= HERO ================= */
+
+.hero {
+  background: linear-gradient(
+    rgba(62, 39, 35, 0.82),
+    rgba(62, 39, 35, 0.82)
+  ),
+  url("../img/producto1.webp");
+
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h2 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.hero p {
+  max-width: 750px;
+  margin: auto;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* ================= TARJETAS ================= */
+
+.card-info {
+  background-color: white;
+  padding: 30px 20px;
+  border-radius: 18px;
+  box-shadow: 0 10px 28px rgba(62, 39, 35, 0.12);
+  height: 100%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-info:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 35px rgba(62, 39, 35, 0.18);
+}
+
+.icono-info {
+  font-size: 2.5rem;
+  color: #6d4c41;
+  margin-bottom: 15px;
+}
+
+.card-info h3 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+  color: #3e2723;
+}
+
+.card-info p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* ================= GALERÍA ELEGANTE ================= */
+
+.galeria-card {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 22px;
+  background-color: #e8e1d8;
+  border: 5px solid white;
+  box-shadow: 0 14px 35px rgba(62, 39, 35, 0.22);
+}
+
+.galeria-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.galeria-card:hover .galeria-img {
+  transform: scale(1.04);
+}
+
+.texto-galeria {
+  color: #6d4c41;
+  font-size: 0.95rem;
+  font-style: italic;
+}
+
+/* ================= FORMULARIO ================= */
+
+.formulario {
+  background-color: white;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 10px 28px rgba(62, 39, 35, 0.12);
+}
+
+.formulario label {
+  font-weight: bold;
+  color: #3e2723;
+}
+
+.formulario .btn-primary {
+  background-color: #6d4c41;
+  border-color: #6d4c41;
+  border-radius: 10px;
+  padding: 10px;
+  font-weight: bold;
+}
+
+.formulario .btn-primary:hover {
+  background-color: #3e2723;
+  border-color: #3e2723;
+}
+
+/* ================= FOOTER ================= */
+
+.footer {
+  background-color: #212121;
+  color: white;
+  text-align: center;
+  padding: 35px 20px;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.social-icon {
+  font-size: 2rem;
+  color: #222;
+  background-color: white;
+  padding: 13px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-icon:hover {
+  transform: scale(1.15);
+}
+
+/* ================= BOTÓN FLOTANTE WHATSAPP ================= */
+
+.whatsapp-flotante {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+
+  width: 58px;
+  height: 58px;
+
+  background-color: #25D366;
+  color: white;
+  border-radius: 50%;
+
+  display: none;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 2rem;
+  text-decoration: none;
+
+  box-shadow: 0 10px 25px rgba(37, 211, 102, 0.45);
+  z-index: 2000;
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.whatsapp-flotante:hover {
+  color: white;
+  transform: scale(1.1);
+  box-shadow: 0 14px 35px rgba(37, 211, 102, 0.6);
+}
+
+.whatsapp-flotante.activo {
+  display: flex;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+
+  .btn-menu {
+    display: block;
+  }
+
+  .menu-links {
+    display: none;
+    position: absolute;
+    top: 58px;
+    left: 0;
+    width: 100%;
+    background-color: #3e2723;
+    flex-direction: column;
+    text-align: center;
+    padding: 20px 0;
+    gap: 15px;
+  }
+
+  .menu-links.activo {
+    display: flex;
+  }
+
+  .hero {
+    padding: 70px 20px;
+  }
+
+  .hero h2 {
+    font-size: 2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .logo {
+    font-size: 1.2rem;
+  }
+
+  .galeria-card {
+    border-radius: 18px;
+    border: 4px solid white;
+  }
+
+  .whatsapp-flotante {
+    right: 18px;
+    bottom: 18px;
+    width: 54px;
+    height: 54px;
+    font-size: 1.8rem;
+  }
+}
